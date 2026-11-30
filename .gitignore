@@ -1,0 +1,26 @@
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local runtime state and exports
+data/
+postgres-data/
+n8n-data/
+backups/
+*.dump
+*.sql.gz
+*.log
+*.execution.json
+*.credentials.json
+compose-validation.*
+
+# Local tooling
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
